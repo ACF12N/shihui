@@ -1,0 +1,13 @@
+# 版本钉死：2026-12-10 环境实测；升级任一依赖前先跑 pytest 全量（python -m pytest tests/）
+fastapi==0.165.2
+uvicorn==0.54.0
+sqlalchemy==2.1.6
+pydantic==2.14.1
+python-jose==3.5.0
+passlib==1.7.4
+bcrypt==4.0.1    # passlib 1.7.4 不兼容 bcrypt 5.x（72 字节口令限制）
+python-multipart==0.0.34
+pillow==12.2.0
+pytest==9.2.0
+httpx==0.28.1
+PyMySQL==1.2.0    # MySQL 驱动（生产库 DATABASE_URL=mysql+pymysql://…）

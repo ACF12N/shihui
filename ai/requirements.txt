@@ -1,0 +1,7 @@
+# 版本钉死：2026-12-10 环境实测（AI 栈：torch/ultralytics/opencv/sentence-transformers）
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.12.0+cu126
+ultralytics==8.4.231
+opencv-python-headless==4.13.0.92   # 服务器无 GUI；与 ultralytics 的 opencv-python 同供 cv2，二选一即可
+numpy==2.4.6
+sentence-transformers==6.3.0

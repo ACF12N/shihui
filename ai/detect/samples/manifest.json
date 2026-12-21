@@ -1,0 +1,92 @@
+[
+  {
+    "category": "backpack",
+    "expected": "backpack",
+    "file": "backpack.jpg",
+    "title": "双肩背包白底图拍摄/商业广告/产品画册/淘宝电商拍摄",
+    "source_url": "https://p3.ssl.qhimgs1.com/t0484f04ef7b72301d3.jpg",
+    "source_kind": "thumb",
+    "site": "www.zcool.com.cn",
+    "bytes": 84408,
+    "shape": [
+      800,
+      800
+    ],
+    "face_check": "clean"
+  },
+  {
+    "category": "umbrella",
+    "expected": "umbrella",
+    "file": "umbrella.jpg",
+    "title": "一把黑色的雨伞",
+    "source_url": "https://p3.ssl.qhimgs1.com/t04fb0ea206d061e869.jpg",
+    "source_kind": "thumb",
+    "site": "699pic.com",
+    "bytes": 15795,
+    "shape": [
+      500,
+      333
+    ],
+    "face_check": "clean"
+  },
+  {
+    "category": "cup",
+    "expected": "cup",
+    "file": "cup.jpg",
+    "title": "decolegaburi mug 三色猫马克杯",
+    "source_url": "https://oss4.wandougongzhu.cn/36bf292d280272f62a28f4096d6cca76.png",
+    "source_kind": "orig",
+    "site": "m.wandougongzhu.cn",
+    "bytes": 67772,
+    "shape": [
+      900,
+      900
+    ],
+    "face_check": "clean"
+  },
+  {
+    "category": "cell phone",
+    "expected": "cell phone",
+    "file": "cellphone.jpg",
+    "title": "红米K30系列手机高清图赏,这个颜值你给打几分?",
+    "source_url": "https://p0.ssl.qhimgs1.com/t01b870caa092c7dc20.jpg",
+    "source_kind": "thumb",
+    "site": "image.so.com",
+    "bytes": 12766,
+    "shape": [
+      640,
+      480
+    ],
+    "face_check": "auto: YOLO person=0, Haar face=0, 纯白背景"
+  },
+  {
+    "category": "book",
+    "expected": "book",
+    "file": "book.jpg",
+    "title": "白底书照片-正版商用图片0l1lt7-摄图新视界",
+    "source_url": "https://p1.ssl.qhimgs1.com/t03c7cb803553b1b3b7.jpg",
+    "source_kind": "thumb",
+    "site": "xsj.699pic.com",
+    "bytes": 78340,
+    "shape": [
+      600,
+      900
+    ],
+    "face_check": "clean"
+  },
+  {
+    "category": "laptop",
+    "expected": "laptop",
+    "file": "laptop.jpg",
+    "title": "白底空白屏幕的笔记本电脑或笔记本电脑",
+    "source_url": "http://p0.so.qhimg.com/t049000c486e7748f19.jpg",
+    "source_kind": "orig",
+    "site": "pic.360.com",
+    "bytes": 39922,
+    "shape": [
+      896,
+      1152
+    ],
+    "face_check": "clean"
+  }
+]

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>拾回 · 校园失物智能协寻平台</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- 静态首帧：与 SplashOverlay 背景一致，消除 Vite 白屏空档；Vue 挂载后由 App.vue 移除 -->
+    <div id="splash-static" style="position:fixed;inset:0;z-index:9999;background:linear-gradient(160deg,#1677ff 0%,#00c6ff 100%);"></div>
+    <script>
+      // 已看过开屏的访客直接隐藏静态首帧，避免二次进站闪屏
+      try {
+        if (localStorage.getItem('shihui_splash_seen')) {
+          document.getElementById('splash-static').style.display = 'none';
+        }
+      } catch (e) { /* localStorage 不可用时静默 */ }
+    </script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

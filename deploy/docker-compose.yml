@@ -1,0 +1,47 @@
+# 拾回全栈一键编排：fastapi + MySQL8 + nginx（前端构建并反代 /api）
+# 用法（在项目根执行）：docker compose -f deploy/docker-compose.yml up --build
+services:
+  backend:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    environment:
+      DATABASE_URL: mysql+pymysql://shihui:shihui_pass@db:3306/shihui?charset=utf8mb4
+      SHIHUI_NO_WARMUP: "0"   # 1=跳过启动时模型预热
+    volumes:
+      - uploads_data:/app/backend/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+    ports:
+      - "8000:8000"   # 直连调试；正常访问走 http://localhost/
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_ROOT_PASSWORD: root_pass
+      MYSQL_DATABASE: shihui
+      MYSQL_USER: shihui
+      MYSQL_PASSWORD: shihui_pass
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-proot_pass"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  frontend:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  db_data:
+  uploads_data:

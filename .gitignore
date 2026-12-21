@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# AI 模型权重（体积过大，需自行下载，见 README）
+ai/embed/model_local/model.safetensors
+ai/detect/weights/yolov8s.pt
+
+# 临时与上传文件
+.temp/
+uploads/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store

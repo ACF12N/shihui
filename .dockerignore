@@ -1,0 +1,10 @@
+.git
+**/__pycache__
+**/*.pyc
+.pytest_cache
+frontend/node_modules
+frontend/dist
+ai/embed/model_local
+backend/uploads/*
+backend/shihui.db
+backend/shihui.db-*
